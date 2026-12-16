@@ -21,7 +21,7 @@ public class Ejemplo043 {
         Scanner entrada = new Scanner(System.in);
         entrada.useLocale(Locale.US);
         // Declarar y generar arreglos en Java
-        
+
         // arreglo de tipo entero
         int[] arreglo1 = new int[5];
         int suma = 0;
@@ -29,29 +29,32 @@ public class Ejemplo043 {
         double promedio;
         // System.out.println(arreglo1.length);
         // arreglo1[2] = 1000;
-        
-        
+        int valor;
+
         for (int i = 0; i < arreglo1.length; i++) {
-            System.out.println("Ingrese un valor por favorr:");
+            System.out.println("Ingrese un valor por favor:");
+            valor = entrada.nextInt();
+            arreglo1[i] = valor;
         }
+
         for (int i = 0; i < arreglo1.length; i++) {
             suma = suma + arreglo1[i];
             acumulador = String.format("%sSubíndice o Índice %d, "
-                    + "con valor %d\n", 
-                    acumulador,i, arreglo1[i]);
+                    + "con valor %d\n",
+                    acumulador, i, arreglo1[i]);
         }
-        promedio = (double)suma / arreglo1.length;
+        promedio = (double) suma / arreglo1.length;
         /* 
             La palabra double esta convirtiendo las variables de suma y 
         arreglo.1.length (que son variables enteros) a una variable decimal
-        */
-        
+         */
+
         acumulador = String.format("%sLa suma total es: %d\n"
-                + "El promedio es:%.2f\n", 
+                + "El promedio es:%.2f\n",
                 acumulador, suma, promedio);
-        System.out.printf("%s\n", 
+        System.out.printf("%s\n",
                 acumulador);
-        
+
     }
 
     public Ejemplo043() {
